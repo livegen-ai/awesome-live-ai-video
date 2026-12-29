@@ -31,6 +31,7 @@ Code, weights, training data and commercial rights can have different licenses. 
 - [Tavus](https://www.tavus.io/) - Hosted conversational video agents for interactive applications. Plan for API integration and response latency.
 - [LiveAvatar](https://www.liveavatar.com/) - Hosted avatar sessions for interactive presenters. Check plan limits and available embedding options.
 - [D-ID](https://www.d-id.com/) - Talking presenters and conversational agents. Check the chosen product's streaming support and consent workflow.
+- [FastFaceSwap](https://fastfaceswap.live/) - Browser and Windows live face swap rendered on cloud GPUs, with a 1080p virtual camera for OBS, Zoom and Discord. Output latency depends on network quality and needs a stable connection.
 - [LiveKit](https://github.com/livekit/livekit) - Self-hostable WebRTC media server with a managed option. Application code must provide effects.
 - [LiveKit Agents](https://github.com/livekit/agents) - Worker framework for real-time participants. You operate the agents and configure any inference services.
 
